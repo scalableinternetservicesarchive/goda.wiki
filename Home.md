@@ -1,0 +1,17 @@
+Welcome to the goda wiki!
+
+1. Send email
+
+2. Select time -> minute
+
+3. Comment driver, Comment hitcher
+
+4. Fix bugs (Kai Yan)
+
+5. Add search to Hitcher
+
+6. Load Test
+
+7. Like
+
+8. UI design
