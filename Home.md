@@ -2,7 +2,7 @@ Welcome to the goda wiki!
 
 1. Send email
 
-2. Select time -> minute
+2. Select time -> minute ---- Done
 
 3. Comment driver, Comment hitcher
 
@@ -19,3 +19,5 @@ Welcome to the goda wiki!
 9. Login as Google
 
 10. Add to google calendar
+
+11. Map direction when show
