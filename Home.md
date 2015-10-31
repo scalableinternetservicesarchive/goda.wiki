@@ -6,9 +6,9 @@ Welcome to the goda wiki!
 
 3. Comment driver, Comment hitcher
 
-4. Fix bugs (Kai Yan)
+4. Fix bugs (Kai Yan) ---- Done
 
-5. Add search to Hitcher
+5. Add search to Hitcher ---- Done
 
 6. Load Test
 
