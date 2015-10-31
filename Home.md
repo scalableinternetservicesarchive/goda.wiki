@@ -4,7 +4,7 @@ Welcome to the goda wiki!
 
 2. Select time -> minute ---- Done
 
-3. Comment driver, Comment hitcher
+3. Comment driver -> index is modified, Comment hitcher
 
 4. Fix bugs (Kai Yan) ---- Done
 
