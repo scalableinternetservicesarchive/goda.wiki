@@ -15,3 +15,7 @@ Welcome to the goda wiki!
 7. Like
 
 8. UI design
+
+9. Login as Google
+
+10. Add to google calendar
